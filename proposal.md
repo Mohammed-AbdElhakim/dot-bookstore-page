@@ -29,7 +29,7 @@ The current Dot Bookstore site is a simple static page with a hero section and f
 - **Front end:** HTML, CSS, JavaScript (Vanilla or a lightweight framework).
 - **Back end / API:** Node.js with Express (or Python Flask) to handle catalogue data and form submissions.
 - **Database:** SQLite or PostgreSQL to store book details and user email subscriptions.
-- **Hosting:** GitHub Pages for static pages, and a cloud provider (like Render or Vercel) for the API and database.
+- **Hosting:** GitHub Pages for static pages (with HTTPS/SSL), and a cloud provider (like Render or Vercel) for the API and database.
 
 ## 6. Plan phases 1, 2, 3 with what ships in each
 - **Phase 1:** Build the static "About" page and basic site layout (HTML/CSS). This is a quick win and establishes the design system.
